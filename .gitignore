@@ -1,0 +1,31 @@
+# Dépendances Node
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# Dépendances Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Variables d'environnement — NE JAMAIS POUSHER
+.env
+backend/.env
+
+# Fichiers lourds / inutiles
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Cache Jupyter
+.ipynb_checkpoints/
+
+# Base de données locale
+*.sqlite
+*.db

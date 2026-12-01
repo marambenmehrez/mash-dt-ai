@@ -1,0 +1,10 @@
+flask
+flask-cors
+mysql-connector-python
+pandas
+bcrypt
+python-dotenv
+scikit-learn
+numpy
+joblib
+requests
